@@ -19,7 +19,7 @@ class AdminUserSeeder extends Seeder
             'email' => 'adty404@gmail.com',
             'email_verified_at' => now(),
             'password' => bcrypt('rahasia'), //secret password
-            'remember_token' => str_random(10),
+            'remember_token' => \Illuminate\Support\Str::random(10),
         ]);
     }
 }

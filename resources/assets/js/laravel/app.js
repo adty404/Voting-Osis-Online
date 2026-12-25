@@ -5,9 +5,9 @@
  * building robust, powerful web applications using Vue and Laravel.
  */
 
-require('./bootstrap');
+import './bootstrap';
+import { createApp } from 'vue';
 
-window.Vue = require('vue');
 
 /**
  * Next, we will create a fresh Vue application instance and attach it to
@@ -18,7 +18,7 @@ window.Vue = require('vue');
 //Vue.component('example-component', require('./components/ExampleComponent.vue'));
 
 /*
-const app = new Vue({
-    el: '#app'
-});
+if (document.querySelector('#app')) {
+    createApp({}).mount('#app');
+}
 */
